@@ -1,0 +1,42 @@
+text = """
+ARTIFICIAL INTELLIGENCE (AI) is one of the most powerful technologies
+of the 21st century! It is transforming industries such as Healthcare,
+Education, Banking, Agriculture, and Manufacturing.
+
+In 2026, Machine Learning (ML), Deep Learning (DL), Natural Language
+Processing (NLP), and Computer Vision are playing an important role
+in solving real-world problems.
+
+For example, an NLP system can analyse thousands of customer reviews,
+identify positive and negative emotions, detect spam messages, and
+automatically generate meaningful summaries.
+
+A company receives more than 50,000 customer reviews every month.
+Around 35,000 reviews are positive, 10,000 are negative, and the
+remaining 5,000 contain neutral feedback.
+
+However, raw text data is not directly understandable by machine
+learning algorithms. Therefore, developers must perform several
+preprocessing operations such as lowercasing, tokenization,
+removing punctuation, handling numbers, removing stopwords,
+stemming, and lemmatization.
+
+Consider this example:
+"THE STUDENTS are learning Python @2026, and they are building
+AI-powered applications! They have completed 15 projects,
+solved 400+ programming questions, and developed 3 machine
+learning models."
+
+Modern NLP applications also use advanced techniques such as
+Word2Vec, GloVe, TF-IDF, BERT, GPT, and Transformer architectures.
+
+These technologies help computers understand the context, meaning,
+relationships, and structure of human language.
+
+Although NLP has achieved remarkable progress, challenges still
+exist in understanding sarcasm, ambiguous sentences, regional
+languages, spelling mistakes, and context-dependent expressions.
+
+The ultimate goal of NLP is to make human-computer communication
+more natural, intelligent, accurate, and efficient.
+"""
