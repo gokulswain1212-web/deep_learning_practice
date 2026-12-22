@@ -1,0 +1,3 @@
+Natural language processing helps computers understand human language.
+Transformers use attention mechanisms to process relationships between words.
+Large language models learn patterns from massive amounts of text.
